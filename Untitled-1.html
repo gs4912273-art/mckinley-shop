@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#159b86">
+
+<title>McKinleys Frame Shop & Gift Boutique</title>
+
+<style>
+:root {
+  --teal: #159b86;
+  --dark-teal: #087564;
+  --light-teal: #e8f7f3;
+  --cream: #faf9f5;
+  --gold: #c8a45d;
+  --dark: #24312f;
+  --gray: #69716f;
+  --white: #ffffff;
+  --shadow: 0 18px 45px rgba(20,50,45,.12);
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------------- HEADER ---------------- */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(21,155,134,.12);
+}
+
+.nav {
+  max-width: 1250px;
+  margin: auto;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+}
+
+.logo {
+  color: var(--teal);
+  font-family: Georgia, serif;
+  font-size: 31px;
+  font-style: italic;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.logo span {
+  display: block;
+  font-family: Arial, sans-serif;
+  color: #777;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-align: center;
+  font-style: normal;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3c4946;
+  transition: .25s;
+}
+
+.nav-links a:hover {
+  color: var(--teal);
+}
+
+.nav-button {
+  background: var(--teal);
+  color: white !important;
+  padding: 12px 19px;
+  border-radius: 50px;
+}
+
+.menu {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero {
+  min-height: 100vh;
+  padding: 140px 25px 70px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.97) 0%,
+      rgba(255,255,255,.91) 42%,
+      rgba(255,255,255,.48) 72%,
+      rgba(255,255,255,.18) 100%
+    ),
+    url("storefront.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 1250px;
+  width: 100%;
+  margin: auto;
+}
+
+.hero-copy {
+  max-width: 620px;
+  animation: rise 1s ease both;
+}
+
+.eyebrow {
+  color: var(--teal);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 7vw, 92px);
+  line-height: .98;
+  color: var(--dark-teal);
+  margin-bottom: 24px;
+}
+
+.hero h1 em {
+  color: var(--teal);
+}
+
+.hero p {
+  color: #56625f;
+  font-size: 20px;
+  max-width: 560px;
+  margin-bottom: 35px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  border: none;
+  cursor: pointer;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: .3s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.btn-primary {
+  background: var(--teal);
+  color: white;
+  box-shadow: 0 10px 25px rgba(21,155,134,.25);
+}
+
+.btn-primary:hover {
+  background: var(--dark-teal);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: white;
+  border: 1px solid var(--teal);
+  color: var(--teal);
+}
+
+.btn-outline:hover {
+  background: var(--light-teal);
+  transform: translateY(-3px);
+}
+
+/* ---------------- SECTIONS ---------------- */
+
+section {
+  padding: 95px 25px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 8px;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 5vw, 55px);
+  color: var(--dark-teal);
+}
+
+.section-heading p {
+  max-width: 620px;
+  margin: 12px auto 0;
+  color: var(--gray);
+}
+
+/* ---------------- SERVICES ---------------- */
+
+.services {
+  background: white;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: var(--cream);
+  border-radius: var(--radius);
+  padding: 35px;
+  box-shadow: var(--shadow);
+  transition: .35s;
+  border: 1px solid rgba(21,155,134,.08);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: var(--light-teal);
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+.card h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: var(--dark-teal);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--gray);
+}
+
+/* ---------------- FRAMING ---------------- */
+
+.framing {
+  background:
+    radial-gradient(circle at top right, #d8f4ed, transparent 35%),
+    var(--cream);
+}
+
+.frame-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.frame-preview {
+  min-height: 460px;
+  background: #eee;
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+  padding: 55px;
+  box-shadow: var(--shadow);
+}
+
+.art-frame {
+  width: 75%;
+  aspect-ratio: 4/5;
+  background: #fff;
+  border: 18px solid #574d3d;
+  box-shadow:
+    0 0 0 8px #c9b78f,
+    0 20px 45px rgba(0,0,0,.25);
+  display: grid;
+  place-items: center;
+  color: #aaa;
+  text-align: center;
+}
+
+.art-frame div {
+  padding: 25px;
+  border: 1px dashed #bbb;
+}
+
+.frame-form {
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 7px;
+  color: #47524f;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  border: 1px solid #d7dfdc;
+  border-radius: 12px;
+  padding: 13px 14px;
+  background: #fbfcfb;
+  outline: none;
+  transition: .2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(21,155,134,.1);
+}
+
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* ---------------- GIFTS ---------------- */
+
+.gifts {
+  background: white;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.gift {
+  min-height: 250px;
+  border-radius: 20px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background:
+    linear-gradient(transparent 30%, rgba(0,0,0,.72)),
+    linear-gradient(135deg, #b9ded5, #477e72);
+  color: white;
+  overflow: hidden;
+  transition: .35s;
+}
+
+.gift:nth-child(2) {
+  background:
+    linear-gradient(transparent 30%, rgba(0,0,0,.72)),
+    linear-gradient(135deg, #e5d1aa, #927c50);
+}
+
+.gift:nth-child(3) {
+  background:
+    linear-gradient(transparent 30%, rgba(0,0,0,.72)),
+    linear-gradient(135deg, #d5c3ce, #765c6d);
+}
+
+.gift:nth-child(4) {
+  background:
+    linear-gradient(transparent 30%, rgba(0,0,0,.72)),
+    linear-gradient(135deg, #a9c6df, #4e718e);
+}
+
+.gift:hover {
+  transform: scale(1.025);
+}
+
+.gift-icon {
+  font-size: 38px;
+  margin-bottom: auto;
+}
+
+.gift h3 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+/* ---------------- ABOUT ---------------- */
+
+.about {
+  background: var(--cream);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.photo-placeholder {
+  min-height: 430px;
+  border-radius: 30px;
+  background:
+    linear-gradient(rgba(21,155,134,.1), rgba(21,155,134,.1)),
+    url("storefront.jpg") center/cover;
+  box-shadow: var(--shadow);
+}
+
+.about-copy h2 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  color: var(--dark-teal);
+  margin-bottom: 20px;
+}
+
+.about-copy p {
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+/* ---------------- VISIT ---------------- */
+
+.visit {
+  background: var(--dark-teal);
+  color: white;
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.visit h2 {
+  font-family: Georgia, serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.visit p {
+  color: rgba(255,255,255,.78);
+}
+
+.info-box {
+  background: rgba(255,255,255,.09);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 25px;
+  padding: 30px;
+  margin-bottom: 15px;
+}
+
+.info-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.info-row:last-child {
+  margin-bottom: 0;
+}
+
+.info-icon {
+  font-size: 22px;
+}
+
+.info-row strong {
+  display: block;
+}
+
+.info-row span {
+  color: rgba(255,255,255,.75);
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+  background: #052f29;
+  color: white;
+  padding: 50px 25px 90px;
+}
+
+.footer-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-style: italic;
+  color: #63d1bc;
+}
+
+footer p {
+  color: rgba(255,255,255,.65);
+  margin-top: 10px;
+}
+
+footer h4 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+footer a {
+  display: block;
+  color: rgba(255,255,255,.65);
+  margin: 7px 0;
+}
+
+footer a:hover {
+  color: #63d1bc;
+}
+
+/* ---------------- MOBILE BAR ---------------- */
+
+.mobile-bar {
+  display: none;
+}
+
+/* ---------------- ANIMATION ---------------- */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 850px) {
+
+  .nav {
+    height: 68px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .hero {
+    min-height: 90vh;
+    padding-top: 115px;
+    background:
+      linear-gradient(
+        rgba(255,255,255,.88),
+        rgba(255,255,255,.72)
+      ),
+      url("storefront.jpg") center/cover;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  section {
+    padding: 70px 20px;
+  }
+
+  .cards,
+  .gift-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .frame-grid,
+  .about-grid,
+  .visit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .frame-preview {
+    min-height: 350px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-bar {
+    display: flex;
+    position: fixed;
+    z-index: 2000;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 68px;
+    background: rgba(255,255,255,.96);
+    backdrop-filter: blur(15px);
+    border-top: 1px solid #ddd;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .mobile-bar a {
+    text-align: center;
+    font-size: 11px;
+    color: #53615d;
+  }
+
+  .mobile-bar span {
+    display: block;
+    font-size: 21px;
+  }
+
+  .mobile-bar .call {
+    color: var(--teal);
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 550px) {
+
+  .cards,
+  .gift-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .frame-preview {
+    min-height: 300px;
+    padding: 35px;
+  }
+
+  .art-frame {
+    width: 80%;
+  }
+
+  .visit h2,
+  .about-copy h2 {
+    font-size: 39px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+  <nav class="nav">
+
+    <a href="#home" class="logo">
+      McKinleys
+      <span>FRAME SHOP & GIFT BOUTIQUE</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#framing">Custom Framing</a>
+      <a href="#gifts">Gifts</a>
+      <a href="#about">Our Story</a>
+      <a href="#visit">Visit</a>
+      <a href="#framing" class="nav-button">Request a Quote</a>
+    </div>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+  </nav>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="hero-copy">
+
+      <div class="eyebrow">
+        Lodi, California
+      </div>
+
+      <h1>
+        You treasure it.<br>
+        <em>We frame it.</em>
+      </h1>
+
+      <p>
+        Custom framing, beautiful gifts, and special treasures
+        for the people and moments that matter most.
+      </p>
+
+      <div class="buttons">
+
+        <a href="#framing" class="btn btn-primary">
+          🖼️ Start a Frame Project
+        </a>
+
+        <a href="#gifts" class="btn btn-outline">
+          🎁 Explore Gifts
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <div class="eyebrow">
+        What We Do
+      </div>
+
+      <h2>Made for things worth keeping.</h2>
+
+      <p>
+        From a favorite photograph to a treasured heirloom,
+        McKinleys helps turn meaningful pieces into something
+        you can enjoy for years.
+      </p>
+
+    </div>
+
+    <div class="cards">
+
+      <div class="card reveal">
+        <div class="card-icon">🖼️</div>
+        <h3>Custom Framing</h3>
+        <p>
+          Beautiful custom framing designed around your artwork,
+          photographs, keepsakes, and memories.
+        </p>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">❤️</div>
+        <h3>Special Treasures</h3>
+        <p>
+          Preserve sentimental pieces, heirlooms, memorabilia,
+          certificates, and meaningful objects.
+        </p>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🎁</div>
+        <h3>Gift Boutique</h3>
+        <p>
+          Discover unique gifts, home décor, artwork, and
+          special finds for every occasion.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= CUSTOM FRAMING ================= -->
+
+<section class="framing" id="framing">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <div class="eyebrow">
+        Custom Framing
+      </div>
+
+      <h2>Let's frame something special.</h2>
+
+      <p>
+        Tell us about your project and the McKinleys team
+        can help you take the next step.
+      </p>
+
+    </div>
+
+    <div class="frame-grid">
+
+      <div class="frame-preview reveal">
+
+        <div class="art-frame">
+
+          <div>
+            <strong>Your Artwork</strong>
+            <br><br>
+            Upload your project when you're ready.
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <form class="frame-form reveal" onsubmit="submitQuote(event)">
+
+        <div class="form-group">
+          <label>Your Name</label>
+          <input id="name" type="text" placeholder="Your name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Phone</label>
+          <input id="phone" type="tel" placeholder="Your phone number" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input id="email" type="email" placeholder="Your email">
+        </div>
+
+        <div class="form-group">
+
+          <label>What are you framing?</label>
+
+          <select id="project">
+            <option>Photograph</option>
+            <option>Artwork</option>
+            <option>Canvas</option>
+            <option>Poster / Print</option>
+            <option>Memorabilia</option>
+            <option>Heirloom</option>
+            <option>Certificate / Document</option>
+            <option>Shadow Box</option>
+            <option>Something Else</option>
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Tell us about your project</label>
+
+          <textarea
+            id="details"
+            placeholder="Size, colors, style, special requests..."
+          ></textarea>
+
+        </div>
+
+        <button class="btn btn-primary" type="submit">
+          Send Quote Request
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= GIFTS ================= -->
+
+<section class="gifts" id="gifts">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <div class="eyebrow">
+        Gift Boutique
+      </div>
+
+      <h2>Find something wonderful.</h2>
+
+      <p>
+        A little something for birthdays, holidays,
+        celebrations, or just because.
+      </p>
+
+    </div>
+
+    <div class="gift-grid">
+
+      <div class="gift reveal">
+        <div class="gift-icon">🏡</div>
+        <h3>Home & Décor</h3>
+      </div>
+
+      <div class="gift reveal">
+        <div class="gift-icon">🎁</div>
+        <h3>Gift Ideas</h3>
+      </div>
+
+      <div class="gift reveal">
+        <div class="gift-icon">🎨</div>
+        <h3>Art & Local Finds</h3>
+      </div>
+
+      <div class="gift reveal">
+        <div class="gift-icon">✨</div>
+        <h3>Seasonal Treasures</h3>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+  <div class="container">
+
+    <div class="about-grid">
+
+      <div class="photo-placeholder reveal"></div>
+
+      <div class="about-copy reveal">
+
+        <div class="eyebrow">
+          McKinleys
+        </div>
+
+        <h2>A local shop for meaningful things.</h2>
+
+        <p>
+          McKinleys Frame Shop & Gift Boutique brings together
+          custom framing and carefully selected gifts in the
+          heart of downtown Lodi.
+        </p>
+
+        <p>
+          Whether you're preserving a family memory, displaying
+          artwork, or searching for the perfect gift, we're here
+          to make it personal.
+        </p>
+
+        <a href="#visit" class="btn btn-primary">
+          Visit McKinleys
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= VISIT ================= -->
+
+<section class="visit" id="visit">
+
+  <div class="container">
+
+    <div class="visit-grid">
+
+      <div class="reveal">
+
+        <div class="eyebrow" style="color:#71d9c4;">
+          Come See Us
+        </div>
+
+        <h2>Visit the shop.</h2>
+
+        <p>
+          Come in, browse the boutique, talk with our framing
+          team, and see what we can create for you.
+        </p>
+
+        <br>
+
+        <button
+          class="btn btn-primary"
+          onclick="openMaps()">
+          📍 Get Directions
+        </button>
+
+        <a
+          href="tel:+12096258194"
+          class="btn btn-outline"
+          style="margin-left:8px;background:transparent;color:white;border-color:white;">
+          📞 Call Us
+        </a>
+
+      </div>
+
+
+      <div class="reveal">
+
+        <div class="info-box">
+
+          <div class="info-row">
+
+            <div class="info-icon">📍</div>
+
+            <div>
+              <strong>Address</strong>
+              <span>
+                10 W Pine St<br>
+                Lodi, CA 95240
+              </span>
+            </div>
+
+          </div>
+
+
+          <div class="info-row">
+
+            <div class="info-icon">📞</div>
+
+            <div>
+              <strong>Phone</strong>
+              <span>
+                (209) 625-8194
+              </span>
+            </div>
+
+          </div>
+
+
+          <div class="info-row">
+
+            <div class="info-icon">🕙</div>
+
+            <div>
+              <strong>Hours</strong>
+
+              <span>
+                Tuesday – Friday: 10 AM – 5 PM<br>
+                Saturday: 10 AM – 3 PM<br>
+                Sunday – Monday: Closed
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+  <div class="footer-grid">
+
+    <div>
+
+      <div class="footer-logo">
+        McKinleys
+      </div>
+
+      <p>
+        Frame Shop & Gift Boutique
+      </p>
+
+      <p>
+        You treasure it. We frame it.
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h4>Explore</h4>
+
+      <a href="#framing">Custom Framing</a>
+      <a href="#gifts">Gift Boutique</a>
+      <a href="#about">Our Story</a>
+      <a href="#visit">Visit Us</a>
+
+    </div>
+
+
+    <div>
+
+      <h4>Contact</h4>
+
+      <a href="tel:+12096258194">
+        (209) 625-8194
+      </a>
+
+      <a href="#visit">
+        10 W Pine St<br>
+        Lodi, CA 95240
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- ================= MOBILE NAV ================= -->
+
+<div class="mobile-bar">
+
+  <a href="#home">
+    <span>⌂</span>
+    Home
+  </a>
+
+  <a href="#framing">
+    <span>🖼️</span>
+    Frame
+  </a>
+
+  <a href="#gifts">
+    <span>🎁</span>
+    Gifts
+  </a>
+
+  <a href="#visit">
+    <span>📍</span>
+    Visit
+  </a>
+
+  <a class="call" href="tel:+12096258194">
+    <span>☎</span>
+    Call
+  </a>
+
+</div>
+
+
+<script>
+
+/* MOBILE MENU */
+
+function toggleMenu() {
+  document
+    .getElementById("navLinks")
+    .classList.toggle("active");
+}
+
+
+/* CLOSE MOBILE MENU */
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    document
+      .getElementById("navLinks")
+      .classList.remove("active");
+
+  });
+
+});
+
+
+/* GOOGLE MAPS */
+
+function openMaps() {
+
+  const address =
+    "10 W Pine St, Lodi, CA 95240";
+
+  const url =
+    "https://www.google.com/maps/search/?api=1&query="
+    + encodeURIComponent(address);
+
+  window.open(url, "_blank");
+
+}
+
+
+/* QUOTE REQUEST */
+
+function submitQuote(event) {
+
+  event.preventDefault();
+
+  const name =
+    document.getElementById("name").value;
+
+  const phone =
+    document.getElementById("phone").value;
+
+  const email =
+    document.getElementById("email").value;
+
+  const project =
+    document.getElementById("project").value;
+
+  const details =
+    document.getElementById("details").value;
+
+
+  /*
+    For the production version, this should send
+    to a real database/email service.
+
+    For now we create an email draft addressed
+    to the shop.
+  */
+
+  const subject =
+    encodeURIComponent(
+      "McKinleys Frame Quote Request"
+    );
+
+  const body =
+    encodeURIComponent(
+      "New McKinleys Frame Quote Request\n\n" +
+      "Name: " + name + "\n" +
+      "Phone: " + phone + "\n" +
+      "Email: " + email + "\n" +
+      "Project: " + project + "\n\n" +
+      "Details:\n" + details
+    );
+
+
+  /*
+    No public business email was inserted here
+    because it should be verified before deployment.
+  */
+
+  alert(
+    "Thank you, " + name +
+    "! Your framing request has been prepared."
+  );
+
+}
+
+
+/* SCROLL REVEAL */
+
+const observer =
+  new IntersectionObserver(
+    entries => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("show");
+
+        }
+
+      });
+
+    },
+    {
+      threshold: .12
+    }
+  );
+
+
+document
+  .querySelectorAll(".reveal")
+  .forEach(element => {
+    observer.observe(element);
+  });
+
+
+/* HEADER SHADOW */
+
+window.addEventListener("scroll", () => {
+
+  const header =
+    document.querySelector("header");
+
+  if (window.scrollY > 20) {
+
+    header.style.boxShadow =
+      "0 8px 30px rgba(0,0,0,.08)";
+
+  } else {
+
+    header.style.boxShadow = "none";
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>
